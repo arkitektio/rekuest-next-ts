@@ -26,7 +26,7 @@ export const createRekuestClient = (config: RekuestConfig) => {
     createClient({
       url: config.wsEndpointUrl,
       connectionParams: () => ({
-        token: token ? `Bearer ${token}` : "",
+        token: token,
       }),
     })
   );
